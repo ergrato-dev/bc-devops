@@ -13,6 +13,8 @@
 
 ---
 
+> 🚧 **En construcción: 0 de 28 semanas publicadas.** Este README describe el programa previsto; el contenido de las semanas está pendiente y el temario puede cambiar.
+
 ## 📋 Descripción
 
 Bootcamp intensivo de **28 semanas (~7 meses)** diseñado para llevar a
